@@ -1,5 +1,7 @@
 # connectome-cook
 
+> **⚠️ This repository is archived.** Development has moved to **[anima-research/connectome-cook](https://github.com/anima-research/connectome-cook)**, which is now the canonical mainline. This repo is kept read-only for history; please open issues and pull requests against the anima-research fork.
+
 Recipes in, deployments out. A CLI that takes a [connectome-host](https://github.com/anima-research/connectome-host) recipe (single agent or multi-agent fleet) and materializes it — either as a runnable Docker artifact bundle (`cook build`) or as a direct install onto your machine (`cook install`), with all required MCP servers **and code extensions** baked in.
 
 The pipeline is split in two: a backend-agnostic *resolution* step (walk the recipe tree, detect components, probe host requirements, collect env/credential values) produces an install plan; a backend materializes it. Every materialization writes a `connectome.lock` recording what was resolved, and `cook run` launches from the lock without re-resolving.
@@ -11,7 +13,7 @@ The pipeline is split in two: a backend-agnostic *resolution* step (walk the rec
 For now, clone + run via Bun:
 
 ```bash
-git clone https://github.com/Tengro/connectome-cook.git
+git clone https://github.com/anima-research/connectome-cook.git
 cd connectome-cook
 bun install
 ./bin/cook --help
